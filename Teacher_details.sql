@@ -31,7 +31,6 @@ WHERE Teacher_Id = 5;
 DELETE From teacher_details
 WHERE Teacher_Id = 3;
 
-Show Tables;
 SELECT * From teacher_details;
 
 Insert Into Teacher_details(t_Name, Age, Salary, Email, Contact_No) Values
